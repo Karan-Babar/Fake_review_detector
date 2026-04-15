@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+  <h2 class="sr-only">Fake review detector using IRTM rule-based analysis</h2>
+  <p class="title">Fake Review Detector</p>
+
+  <p class="section-label">Try a sample</p>
+  <div class="sample-row">
+    <button class="sbtn" onclick="load('fake1')">Overly positive</button>
+    <button class="sbtn" onclick="load('fake2')">Repetitive pattern</button>
+    <button class="sbtn" onclick="load('fake3')">Incentivized fake</button>
+    <button class="sbtn" onclick="load('genuine1')">Genuine review</button>
+    <button class="sbtn" onclick="load('genuine2')">Mixed review</button>
+  </div>
+
+  <textarea id="rev" placeholder="Paste any product or service review here and click Analyze..."></textarea>
+  <br>
+  <button class="btn" onclick="analyze()">Analyze Review</button>
+
+  <div id="out" style="display:none" class="result-card">
+    <div class="verdict" id="vLabel"></div>
+    <div style="font-size:13px;color:var(--color-text-secondary);margin-top:2px;" id="vSub"></div>
+    <div class="conf-bg"><div class="conf-fill" id="confBar"></div></div>
+    <div style="font-size:12px;color:var(--color-text-secondary);" id="confPct"></div>
+
+    <hr class="divider">
+    <p class="section-label">Why this verdict</p>
+    <div class="reason-box" id="reasonBox"></div>
+
+    <p class="section-label">IRTM feature scores</p>
+    <div id="scoreRows"></div>
+
+    <p class="section-label">Text metrics</p>
+    <div class="metrics-grid" id="metricsGrid"></div>
+
+    <p class="section-label">Signals detected</p>
+    <div class="tags-row" id="tagsRow"></div>
+  </div>
+</div>
+
+   <script src="script.js"></script>
+</body>
+</html>
