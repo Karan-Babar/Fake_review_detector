@@ -114,7 +114,7 @@ The system provides:
 
 ## 👤 Author
 
-* Your Name
+* Karan Babar
 
 ---
 
